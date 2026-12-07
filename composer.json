@@ -1,0 +1,20 @@
+{
+  "name": "pervaiz123/be09-student-management",
+  "description": "PHP and MySQL Student Management System using PDO and Composer PSR-4 autoloading.",
+  "type": "project",
+  "license": "proprietary",
+  "require": {
+    "php": ">=8.1",
+    "ext-pdo": "*",
+    "ext-pdo_mysql": "*",
+    "vlucas/phpdotenv": "^5.6"
+  },
+  "autoload": {
+    "psr-4": {
+      "BloomRix\\BE09\\": "app/"
+    }
+  },
+  "config": {
+    "sort-packages": true
+  }
+}

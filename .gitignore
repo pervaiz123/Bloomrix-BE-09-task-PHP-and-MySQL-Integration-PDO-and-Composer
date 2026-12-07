@@ -1,0 +1,22 @@
+# Environment credentials
+.env
+.env.*
+
+!.env.example
+
+# Composer dependencies
+/vendor/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE settings
+.vscode/
+.idea/
